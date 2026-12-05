@@ -1,0 +1,53 @@
+@source "./";
+
+@font-face {
+  font-family: 'Geist';
+  src: url('../../ui-tokens/fonts/Geist-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('../../ui-tokens/fonts/GeistMono-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Izoard';
+  src: url('../../ui-tokens/fonts/Izoard-Regular.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Signate';
+  src: url('../../ui-tokens/fonts/Signate-Black.ttf') format('truetype');
+  font-display: swap;
+}
+
+@custom-variant ui-dark (&:where([data-ui-mode='dark'], [data-ui-mode='dark'] *));
+
+@theme inline {
+  --color-ui-canvas: var(--ui-canvas);
+  --color-ui-surface: var(--ui-surface);
+  --color-ui-raised: var(--ui-raised);
+  --color-ui-ink: var(--ui-ink);
+  --color-ui-ink-soft: var(--ui-ink-soft);
+  --color-ui-ink-faint: var(--ui-ink-faint);
+  --color-ui-hair: var(--ui-hair);
+  --color-ui-accent: var(--ui-accent);
+  --color-ui-accent-ink: var(--ui-accent-ink);
+  --color-ui-ok: var(--ui-ok);
+  --color-ui-warn: var(--ui-warn);
+  --color-ui-danger: var(--ui-danger);
+  --radius-ui-sm: var(--ui-radius-sm);
+  --radius-ui-md: var(--ui-radius-md);
+  --radius-ui-lg: var(--ui-radius-lg);
+  --radius-ui-pill: var(--ui-radius-pill);
+  --font-ui-sans: var(--ui-font-sans);
+  --font-ui-display: var(--ui-font-display);
+  --font-ui-mono: var(--ui-font-mono);
+  --shadow-ui-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow-ui-lg: 0 24px 48px -16px rgb(0 0 0 / 0.3);
+}

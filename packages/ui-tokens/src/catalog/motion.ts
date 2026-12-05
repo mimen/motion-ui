@@ -1,0 +1,88 @@
+import type { CatalogEntry } from './types';
+
+export const motionCatalog = [
+  {
+    id: 'morph-button',
+    title: 'Morph button',
+    blurb: 'Width springs into a spinner, lands on a check, returns to its label.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'stretchy-switch',
+    title: 'Stretchy switch',
+    blurb: 'Each edge of the knob rides its own spring, so it leans into the flip.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'liquid-tabs',
+    title: 'Liquid tabs',
+    blurb: 'The leading edge outruns the trailing edge, then the indicator catches up.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'rubber-slider',
+    title: 'Rubber slider',
+    blurb: 'Drag past the ends and the track gives with diminishing resistance.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'media-player',
+    title: 'Media player',
+    blurb: 'Morphing play glyph, scrubbable progress, tabular time.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'drawing-chart',
+    title: 'Self-drawing chart',
+    blurb: 'Draws itself into view; a spring-following guide tracks your finger.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'command-palette',
+    title: 'Command palette',
+    blurb: 'Tap to search, or press ⌘K on a keyboard. The highlight glides between results.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'toast-stack',
+    title: 'Toast stack',
+    blurb: 'Stacked toasts fan out on tap or hover and swipe away.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'dynamic-island',
+    title: 'Dynamic island',
+    blurb: 'One pill, four states, content blur-swapped inside.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'rolling-number',
+    title: 'Rolling number',
+    blurb: 'Each digit rolls on its own wheel, odometer style.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'otp-input',
+    title: 'One-time code',
+    blurb: 'A caret glides between cells; a full code becomes a chip.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+  {
+    id: 'hold-to-delete',
+    title: 'Hold to delete',
+    blurb: 'Press and hold to fill. Let go early and it springs back.',
+    group: 'Motion',
+    platforms: ['web', 'native'],
+  },
+] as const satisfies readonly CatalogEntry[];

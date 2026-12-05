@@ -1,0 +1,24 @@
+{
+  "name": "motion-ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun run --cwd apps/ui-gallery dev",
+    "dev:native": "bun run --cwd apps/ui-gallery-native web",
+    "typecheck": "bun run --filter '*' typecheck",
+    "lint": "bun run --filter '*' lint",
+    "test": "bun run --filter '*' test",
+    "build": "bun run --cwd apps/ui-gallery build && bun run --cwd apps/ui-gallery-native export:web",
+    "site": "bash scripts/assemble-site.sh"
+  },
+  "overrides": {
+    "@react-native/babel-preset": "0.86.2",
+    "@react-native/metro-babel-transformer": "0.86.2",
+    "@react-native/metro-config": "0.86.2"
+  }
+}

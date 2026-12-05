@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "motion-ui",
+    "slug": "motion-ui-gallery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": ["expo-font"],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "experiments": {
+      "baseUrl": "/motion-ui/native"
+    }
+  }
+}
