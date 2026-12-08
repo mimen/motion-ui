@@ -19,7 +19,6 @@ The written guidance on when and how to use motion lives in Milad's design stand
 | [packages/ui-native/src](packages/ui-native/src) | Expo components (Reanimated, Gesture Handler). `springs.ts` here adapts the table for Reanimated; `haptics.ts` and `motion-preference.ts` cover haptics and reduced motion |
 | [apps/ui-gallery](apps/ui-gallery) | The web gallery (Vite) |
 | [apps/ui-gallery-native](apps/ui-gallery-native) | The Expo gallery |
-| [preview](preview) | Built output of a separate AUF.network preview app, served at `/motion-ui/preview/network/`. Not source |
 
 The packages are bun workspaces named `@motion-ui/tokens`, `@motion-ui/web`, and `@motion-ui/native`. They are private and exist only so the galleries can import them.
 
