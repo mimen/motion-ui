@@ -34,7 +34,7 @@
     "expo-haptics": "~57.0.3",
     "globals": "17.15.1",
     "lucide-react-native": "^0.520.0",
-    "prettier": "3.4.2",
+    "prettier": "3.10.3",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-native": "0.86.3",
