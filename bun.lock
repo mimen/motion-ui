@@ -11,7 +11,7 @@
       "dependencies": {
         "@motion-ui/tokens": "*",
         "@motion-ui/web": "*",
-        "lucide-react": "1.24.0",
+        "lucide-react": "1.25.0",
         "motion": "14.11.1",
         "react": "19.2.7",
         "react-dom": "19.2.7",
@@ -129,7 +129,7 @@
       "dependencies": {
         "@motion-ui/tokens": "*",
         "cmdk": "1.1.1",
-        "lucide-react": "1.24.0",
+        "lucide-react": "1.25.0",
         "motion": "14.11.1",
         "qrcode-generator": "^2.0.4",
         "radix-ui": "1.9.0",
@@ -1116,7 +1116,7 @@
 
     "lru-cache": ["lru-cache@5.1.1", "", { "dependencies": { "yallist": "^3.0.2" } }, "sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w=="],
 
-    "lucide-react": ["lucide-react@1.24.0", "", { "peerDependencies": { "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-YT6mBD8lGKkg4nM39enlm94/sfJIiW0YKUT60fBy4YK8tai31ylg1VhGNWxkpSKHo9UagfnZqwIff3HTDQwXeA=="],
+    "lucide-react": ["lucide-react@1.25.0", "", { "peerDependencies": { "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-/mdJTRbiwcLOQ1NZZK1amZF9rIZyvO18D6r9TngE6TG1NmqHgFuT4eE7Xrkm9UsXMbBJD1NlfwHVltCDWHrOTw=="],
 
     "lucide-react-native": ["lucide-react-native@0.520.0", "", { "peerDependencies": { "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-native": "*", "react-native-svg": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0" } }, "sha512-OOD49BbOhIDmOIGhLvXPqVVNFA5+R30Rm9WsHGsA4wbnilNQPkSbc1W+axo1HwqjCcIfobeQL27d3rYgs8P4hA=="],
 
